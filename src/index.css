@@ -1,0 +1,16 @@
+@import "tailwindcss";
+html, body, #root { height: 100%; }
+body { margin:0; font-family: Inter, "Segoe UI", system-ui, sans-serif; color:#d5dbe8; background:#0a0f16; }
+button,a,input,textarea,select { -webkit-tap-highlight-color:transparent; }
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible { outline:2px solid #38bdf8; outline-offset:2px; }
+button { cursor:pointer; }
+button:disabled { cursor:not-allowed; }
+::-webkit-scrollbar { width:9px; height:9px; }
+::-webkit-scrollbar-thumb { background:#2a3347; border-radius:6px; }
+::-webkit-scrollbar-track { background:#0b0f17; }
+.mono { font-family:"Cascadia Code",Consolas,monospace; }
+input[type="checkbox"],input[type="radio"] { cursor:pointer; }
+select option { background:#111722; color:#d5dbe8; }
+.recharts-surface:focus { outline:none; }
+textarea { resize:vertical; }
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

@@ -1,0 +1,4 @@
+import { useState } from 'react';
+import { ChevronDown, ChevronRight } from 'lucide-react';
+export function JsonView({data}:{data:any}) {return <pre className="mono max-h-[32rem] overflow-auto rounded-lg border border-slate-800 bg-[#090e15] p-4 text-[11px] leading-6 text-emerald-200">{JSON.stringify(data,null,2)}</pre>;}
+export function EventViewer({event}:{event:Record<string,any>}) {const [expanded,setExpanded]=useState(true);return <div className="rounded-lg border border-slate-800 bg-[#0b1019]"><button onClick={()=>setExpanded(!expanded)} className="flex w-full items-center gap-2 border-b border-slate-800 px-4 py-3 text-left text-xs font-medium text-slate-300">{expanded?<ChevronDown className="h-4 w-4"/>:<ChevronRight className="h-4 w-4"/>}Synthetic raw event</button>{expanded&&<JsonView data={event}/>}</div>;}
